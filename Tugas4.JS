@@ -22,3 +22,4 @@ tombol.addEventListener("click", function() {
         output.style.color = "red";
     }
 });
+// Commit ketiga: Integrasi DOM selesai
